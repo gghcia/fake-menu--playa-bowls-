@@ -101,3 +101,23 @@ ul {
     margin-right: 20px;
     font-weight: bold;
 }
+
+.bowl {
+    display: flex;
+    align-items: center;
+}
+
+.smoothie {
+    display: flex;
+    align-items: center;
+}
+
+.quencher {
+    display: flex;
+    align-items: center;
+}
+
+.coffee {
+    display: flex;
+    align-items: center;
+}
